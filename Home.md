@@ -1,6 +1,6 @@
 Welcome to the ECMT-674-Project wiki!
 
-#Variable & Data Names
+# Variable & Data Names
 
 cameron     - time series of y variable
 
